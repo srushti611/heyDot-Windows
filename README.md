@@ -56,3 +56,15 @@ heyDot-Windows-Product/
 
 └── README.md           # Documentation
 
+
+
+\---
+
+
+
+\## 💖 Acknowledgements \& Inspiration
+
+This project is inspired by and built upon the core concepts introduced by \*\*\[Shub3am/heyDot](https://github.com/Shub3am/heyDot)\*\*. Huge credit goes to the original creator for the foundational inspiration behind building a context-aware companion workflow!
+
+
+
